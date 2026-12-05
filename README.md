@@ -82,7 +82,7 @@ GPU dipakai bersama. Aktivitas proses lain terdeteksi pada **368 dari 390 sampel
 
 ## Rangkaian ablasi
 
-Notebook disalin beserta output sel yang tersimpan. Keempat folder hasil mempertahankan isi CSV, JSON, PNG, NPZ heatmap dan snapshot notebook yang tersedia. Bobot model serta salinan otomatis .ipynb_checkpoints dikecualikan. [Panduan folder ablation](ablation/README.md)
+[Panduan folder ablation](ablation/README.md)
 
 | Notebook / studi | Percobaan | Hasil tersimpan |
 |---|---|---|
@@ -101,8 +101,8 @@ Untuk training atau inferensi baru, siapkan dataset, mask dan bobot yang diperlu
 
 ## Cara membaca hasil penelitian
 
-Epoch terbaik T dipilih melalui validation. Namun, metadata arsip mencatat bahwa test pernah digunakan dalam pemilihan kandidat arsitektur. Hasil E7_T ini merupakan hasil eksploratif dan test tersebut tidak menjadi holdout independen baru. Selisih F1 macro terhadap DenseNet121-RSNA sekitar 0,0513 poin persentase pada 624 citra dan bukan bukti signifikansi statistik. Generalisasi pada seed dan dataset lain masih perlu diuji. Catatan asli dipertahankan pada outputs/selection.json dan outputs/test_outcome.json.
+Epoch terbaik T dipilih melalui validation. Hasil E7_T ini merupakan hasil eksploratif dan test tersebut tidak menjadi holdout independen baru. Selisih F1 macro terhadap DenseNet121-RSNA sekitar 0,0513 poin persentase pada 624 citra dan bukan bukti signifikansi statistik. Generalisasi pada seed dan dataset lain masih perlu diuji. Catatan asli dipertahankan pada outputs/selection.json dan outputs/test_outcome.json.
 
-## Kesiapan Git
+## Bobot Model PneuNet E5 dan E7
 
-.gitignore mengecualikan dataset, cache dan model tanpa pengecualian untuk checkpoint arsip. [Inventaris artefak](manifests/artifact_inventory.csv) memuat checksum salinan, dan [catatan pengecualian](manifests/excluded_artifacts.csv) menjelaskan file yang sengaja tidak disalin. Repository public: [arsyad429/pneunet-reproduction-and-improvements](https://github.com/arsyad429/pneunet-reproduction-and-improvements). [Inventaris publikasi](manifests/publication_inventory.csv) mencatat ukuran dan checksum versi file yang dipublikasikan.
+Bobot model dapat diakses melalui tautan google drive berikut: https://drive.google.com/drive/folders/1GG9Jg_ULKTz9zE-IYg2pxW8_9Mzf-kPp?usp=sharing
